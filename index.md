@@ -1,7 +1,7 @@
 # 🇫🇷 VERSION FRANÇAISE
 ## Politique de Confidentialité – HealthTool
 
-Dernière mise à jour : 17 février 2026
+Dernière mise à jour : 5 mai 2026
 
 HealthTool respecte votre vie privée et s’engage à protéger vos données personnelles.
 
@@ -36,13 +36,13 @@ HealthTool :
 
 - N’utilise aucun outil de tracking
 - N’effectue aucun profilage
-- N’exploite aucune donnée à des fins publicitaires
+- N’exploite aucune donnée de santé à des fins publicitaires
 - N’intègre aucun système d’analyse externe
 - Aucune donnée n’est utilisée pour suivre vos mouvements ou analyser votre comportement à des fins commerciales.
 
 ### 4. Publicité
 
-À son lancement, HealthTool ne contient aucune publicité.
+À son lancement, HealthTool HealthTool affiche désormais des publicités (via Google AdMob). Les données de santé et d’activité ne sont pas utilisées à des fins publicitaires. Google AdMob peut collecter des informations techniques (identifiant publicitaire, type d’appareil, etc.) pour diffuser et mesurer les annonces.é.
 
 ### 5. Sécurité
 
